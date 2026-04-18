@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fruit Freshness - Login</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <div class="background-overlay"></div>
+    <div class="glass-container auth-container">
+        <header>
+            <h1><i class="fas fa-key"></i> Welcome Back</h1>
+            <p>Sign in to access the Fruit Freshness Detector</p>
+        </header>
+
+        <main>
+            <form id="login-form" class="auth-card">
+                <div id="error-message" class="error-message"></div>
+                <label>
+                    Email address
+                    <input type="email" id="email" placeholder="you@example.com" required>
+                </label>
+                <label>
+                    Password
+                    <input type="password" id="password" placeholder="Enter your password" required>
+                </label>
+                <button type="submit" class="btn primary-btn">Log In</button>
+                <p class="auth-note">New here? <a href="signup.html">Create an account</a></p>
+            </form>
+        </main>
+    </div>
+    <script src="auth.js"></script>
+</body>
+</html>
